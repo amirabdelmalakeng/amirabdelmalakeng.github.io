@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Force-controlled scrubbing robot | Amir Abdelmalak</title>
+    <meta
+      name="description"
+      content="I calibrated a load cell and wrote a Python tool to track the motion of a robotic arm."
+    />
+    <meta name="theme-color" content="#0b0d0e" />
+    <link rel="icon" href="../../mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="../../fonts/display.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../site.js" defer></script>
+  </head>
+  <body id="top" class="detail">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Main navigation -->
+    <header class="mast">
+      <div class="wrap top">
+        <a class="brand" href="../../index.html" aria-label="Amir Abdelmalak home"
+          ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 36" fill="none" aria-hidden="true">
+            <path fill="#FAFAFA" d="M0 34 19 2h7l5 12-5 8-4-10L9 34zm23 0L42 2h7l14 32h-9l-9-22-13 22z" />
+            <path d="M37.5 28H48l2.6 6H34z" fill="#ff732b" /></svg
+        ></a>
+        <nav id="nav" aria-label="Main navigation">
+          <a href="../../index.html#projects">Projects</a><a href="../../index.html#about">About</a
+          ><a href="../../index.html#publications">Publications</a>
+        </nav>
+        <a href="#contact" class="btn contact"
+          ><svg
+            aria-hidden="true"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+            <path d="m4 6 8 6 8-6" /></svg
+          >Contact</a
+        >
+        <button class="mobile" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <i></i><i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <div class="case wrap">
+        <!-- Project overview -->
+        <div class="case-head">
+          <a class="crumb" href="../../index.html#projects"
+            ><svg
+              aria-hidden="true"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="3" width="7" height="7" rx="1" />
+              <rect x="3" y="14" width="7" height="7" rx="1" />
+              <rect x="14" y="14" width="7" height="7" rx="1" />
+            </svg>
+            All projects</a
+          >
+          <div class="mono overline">Mechatronics</div>
+          <h1>Force-controlled scrubbing robot<span>.</span></h1>
+          <p>
+            A scrubbing arm has to follow a path while pressing against a surface. My role was to build parts
+            of the mechanism and measure how the arm behaved during each stroke.
+          </p>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt>Role</dt>
+            <dd>Undergraduate researcher</dd>
+          </div>
+          <div>
+            <dt>Setting</dt>
+            <dd>Rutgers University</dd>
+          </div>
+          <div>
+            <dt>Tools &amp; methods</dt>
+            <dd>Load cells, Python, manual milling, 3D printing</dd>
+          </div>
+        </dl>
+        <figure class="full-fig">
+          <button class="photo" aria-label="Enlarge image" aria-haspopup="dialog">
+            <img
+              src="../../assets/robot.jpg"
+              alt="Labeled views of the tendon-driven robot showing the mechanism and drive assembly"
+            /><span
+              ><svg
+                aria-hidden="true"
+                width="19"
+                height="19"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 9V3h6M3 15v6h6m6 0h6v-6M15 3h6v6" /></svg
+            ></span>
+          </button>
+          <figcaption>Mechanical arm, load cell, and motor assembly in the Rutgers lab.</figcaption>
+        </figure>
+        <section class="story">
+          <div>
+            <h2>Measuring contact force</h2>
+            <p>
+              At the Rutgers Lab for Machines, Manufacturing, & Mechatronics, I machined aluminum parts,
+              3D-printed components, and assembled robot hardware.
+            </p>
+            <p>
+              I designed a signal-conditioning amplifier and integrated and calibrated the load cell. The team
+              used this measurement as feedback during closed-loop experiments.
+            </p>
+          </div>
+          <figure class="first">
+            <button class="photo" aria-label="Enlarge image" aria-haspopup="dialog">
+              <img
+                src="../../assets/force.jpg"
+                alt="Plot of measured contact force over time for several control settings"
+              /><span
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9V3h6M3 15v6h6m6 0h6v-6M15 3h6v6" /></svg
+              ></span>
+            </button>
+            <figcaption>Experimental force tracking under different control settings.</figcaption>
+          </figure>
+        </section>
+        <section class="story">
+          <div>
+            <h2>Tracking each stroke</h2>
+            <p>
+              I wrote a Python tool to quantify motion and vibration from test videos. That let us compare how
+              the arm moved over repeated passes across the surface.
+            </p>
+            <p>
+              The closed-loop experiments showed more consistent scrubbing. The team’s work appeared at the
+              2024 IEEE International Conference on Robotics and Automation.
+            </p>
+            <a
+              class="textlink"
+              href="https://doi.org/10.1109/ICRA57147.2024.10610594"
+              target="_blank"
+              rel="noopener"
+              >Read the IEEE paper</a
+            >
+          </div>
+          <figure class="">
+            <button class="photo" aria-label="Enlarge image" aria-haspopup="dialog">
+              <img
+                src="../../assets/strokes.jpg"
+                alt="Successive views of the scrubbing tool and surface during testing"
+                loading="lazy"
+              /><span
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9V3h6M3 15v6h6m6 0h6v-6M15 3h6v6" /></svg
+              ></span>
+            </button>
+            <figcaption>The test surface before scrubbing and after one, two, and four strokes.</figcaption>
+          </figure>
+        </section>
+        <div class="more">
+          <a class="textlink" href="../../index.html#projects">All projects</a
+          ><a class="follow" href="../workbench/index.html"
+            ><span class="mono">Next project</span>Integrated workbench</a
+          >
+        </div>
+      </div>
+    </main>
+    <!-- Contact information -->
+    <footer id="contact">
+      <div class="wrap">
+        <div class="connect">
+          <div>
+            <h2>Get in touch<span>.</span></h2>
+          </div>
+          <div class="contactpanel">
+            <div class="mailrow">
+              <a class="address" href="mailto:amir.abdelmalak.eng@gmail.com">amir.abdelmalak.eng@gmail.com</a>
+              <button id="copy" aria-label="Copy email address" title="Copy email address">
+                <svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="8" y="8" width="12" height="13" rx="2" />
+                  <path d="M15 5V3H3v12h2" />
+                </svg>
+              </button>
+              <div role="status" class="copyinfo"></div>
+            </div>
+            <div class="bottomlinks">
+              <a href="https://www.linkedin.com/in/amir-abdelmalak/" target="_blank" rel="noopener"
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M4 2a2 2 0 1 0 0 4 2 2 0 1 0 0-4ZM2 8h4v14H2zm7 0h4v2c.9-1.4 2.2-2.3 4.4-2.3 3.7 0 4.6 2.4 4.6 6.1V22h-4v-7c0-2.2-.4-3.4-2.3-3.4-1.8 0-2.7 1.3-2.7 3.4v7H9z"
+                  />
+                </svg>
+                LinkedIn</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="signature"><small>© 2026 Amir Abdelmalak</small><a href="#top">Back to top</a></div>
+      </div>
+    </footer>
+
+    <!-- Image viewer -->
+    <dialog id="lightbox" aria-label="Expanded project image">
+      <div class="viewer">
+        <button class="dismiss" aria-label="Close image" autofocus>
+          <svg
+            aria-hidden="true"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m6 6 12 12M6 18 18 6" />
+          </svg></button
+        ><img alt="" />
+        <p></p>
+      </div>
+    </dialog>
+  </body>
+</html>

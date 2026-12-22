@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Detonation wave simulation | Amir Abdelmalak</title>
+    <meta
+      name="description"
+      content="My ANSYS Fluent model predicted a wave speed of 1.96 km/s, within 0.5% of theory."
+    />
+    <meta name="theme-color" content="#0b0d0e" />
+    <link rel="icon" href="../../mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="../../fonts/display.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../site.js" defer></script>
+  </head>
+  <body id="top" class="detail">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Main navigation -->
+    <header class="mast">
+      <div class="wrap top">
+        <a class="brand" href="../../index.html" aria-label="Amir Abdelmalak home"
+          ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 36" fill="none" aria-hidden="true">
+            <path fill="#FAFAFA" d="M0 34 19 2h7l5 12-5 8-4-10L9 34zm23 0L42 2h7l14 32h-9l-9-22-13 22z" />
+            <path d="M37.5 28H48l2.6 6H34z" fill="#ff732b" /></svg
+        ></a>
+        <nav id="nav" aria-label="Main navigation">
+          <a href="../../index.html#projects">Projects</a><a href="../../index.html#about">About</a
+          ><a href="../../index.html#publications">Publications</a>
+        </nav>
+        <a href="#contact" class="btn contact"
+          ><svg
+            aria-hidden="true"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+            <path d="m4 6 8 6 8-6" /></svg
+          >Contact</a
+        >
+        <button class="mobile" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <i></i><i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <div class="case wrap">
+        <!-- Project overview -->
+        <div class="case-head">
+          <a class="crumb" href="../../index.html#projects"
+            ><svg
+              aria-hidden="true"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="3" width="7" height="7" rx="1" />
+              <rect x="3" y="14" width="7" height="7" rx="1" />
+              <rect x="14" y="14" width="7" height="7" rx="1" />
+            </svg>
+            All projects</a
+          >
+          <div class="mono overline">Computational fluid dynamics</div>
+          <h1>Detonation wave simulation<span>.</span></h1>
+          <p>
+            Before working with a rotating detonation engine, I modeled a pulse detonation tube. The first
+            test of the model was whether the simulated wave traveled at the speed predicted by theory.
+          </p>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt>Role</dt>
+            <dd>Modeling and analysis</dd>
+          </div>
+          <div>
+            <dt>Setting</dt>
+            <dd>Computational study</dd>
+          </div>
+          <div>
+            <dt>Tools &amp; methods</dt>
+            <dd>ANSYS Fluent, finite-rate chemistry, CFD</dd>
+          </div>
+        </dl>
+        <figure class="full-fig">
+          <button class="photo" aria-label="Enlarge image" aria-haspopup="dialog">
+            <img
+              src="../../assets/pressure-field.png"
+              alt="Five pressure contours from a simulated detonation wave moving along a tube"
+            /><span
+              ><svg
+                aria-hidden="true"
+                width="19"
+                height="19"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 9V3h6M3 15v6h6m6 0h6v-6M15 3h6v6" /></svg
+            ></span>
+          </button>
+          <figcaption>Successive pressure fields show the wave moving through the simulated tube.</figcaption>
+        </figure>
+        <section class="story">
+          <div>
+            <h2>Modeling the wave</h2>
+            <p>
+              I built a two-dimensional axisymmetric model of a hydrogen–air pulse detonation engine in ANSYS
+              Fluent. I used a uniform mesh, a density-based solver, and finite-rate chemistry.
+            </p>
+            <p>
+              The pressure front moves along the tube in the sequence above. I used virtual probes to measure
+              its speed.
+            </p>
+          </div>
+          <figure class="first">
+            <button class="photo" aria-label="Enlarge image" aria-haspopup="dialog">
+              <img src="../../assets/mesh.png" alt="Simulation mesh with a magnified view of the grid" /><span
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9V3h6M3 15v6h6m6 0h6v-6M15 3h6v6" /></svg
+              ></span>
+            </button>
+            <figcaption>Computational domain and detail of the grid.</figcaption>
+          </figure>
+        </section>
+        <section class="story">
+          <div>
+            <h2>Comparing against theory</h2>
+            <p>
+              I compared the arrival times of pressure spikes at three virtual probes. The resulting wave
+              speed was 1.96 km/s, within 0.5% of the Chapman–Jouguet prediction.
+            </p>
+            <p>
+              The agreement gave me a check on wave propagation in the numerical model before moving on to
+              more complex engine research.
+            </p>
+          </div>
+          <figure class="">
+            <button class="photo" aria-label="Enlarge image" aria-haspopup="dialog">
+              <img
+                src="../../assets/pressure-traces.jpg"
+                alt="Simulated pressure at three locations with a separate peak at each probe"
+                loading="lazy"
+              /><span
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9V3h6M3 15v6h6m6 0h6v-6M15 3h6v6" /></svg
+              ></span>
+            </button>
+            <figcaption>Pressure histories at three probes along the modeled tube.</figcaption>
+          </figure>
+        </section>
+        <div class="more">
+          <a class="textlink" href="../../index.html#projects">All projects</a
+          ><a class="follow" href="../robot/index.html"
+            ><span class="mono">Next project</span>Force-controlled robot</a
+          >
+        </div>
+      </div>
+    </main>
+    <!-- Contact information -->
+    <footer id="contact">
+      <div class="wrap">
+        <div class="connect">
+          <div>
+            <h2>Get in touch<span>.</span></h2>
+          </div>
+          <div class="contactpanel">
+            <div class="mailrow">
+              <a class="address" href="mailto:amir.abdelmalak.eng@gmail.com">amir.abdelmalak.eng@gmail.com</a>
+              <button id="copy" aria-label="Copy email address" title="Copy email address">
+                <svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="8" y="8" width="12" height="13" rx="2" />
+                  <path d="M15 5V3H3v12h2" />
+                </svg>
+              </button>
+              <div role="status" class="copyinfo"></div>
+            </div>
+            <div class="bottomlinks">
+              <a href="https://www.linkedin.com/in/amir-abdelmalak/" target="_blank" rel="noopener"
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M4 2a2 2 0 1 0 0 4 2 2 0 1 0 0-4ZM2 8h4v14H2zm7 0h4v2c.9-1.4 2.2-2.3 4.4-2.3 3.7 0 4.6 2.4 4.6 6.1V22h-4v-7c0-2.2-.4-3.4-2.3-3.4-1.8 0-2.7 1.3-2.7 3.4v7H9z"
+                  />
+                </svg>
+                LinkedIn</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="signature"><small>© 2026 Amir Abdelmalak</small><a href="#top">Back to top</a></div>
+      </div>
+    </footer>
+
+    <!-- Image viewer -->
+    <dialog id="lightbox" aria-label="Expanded project image">
+      <div class="viewer">
+        <button class="dismiss" aria-label="Close image" autofocus>
+          <svg
+            aria-hidden="true"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m6 6 12 12M6 18 18 6" />
+          </svg></button
+        ><img alt="" />
+        <p></p>
+      </div>
+    </dialog>
+  </body>
+</html>

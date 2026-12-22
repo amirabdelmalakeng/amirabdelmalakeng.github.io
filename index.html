@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Amir Abdelmalak | Aerospace Engineering</title>
+    <meta
+      name="description"
+      content="Explore Amir Abdelmalak’s aerospace engineering projects in experimental propulsion, mechanical testing, robotics, and fabrication."
+    />
+    <meta name="theme-color" content="#0b0d0e" />
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/display.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body id="top" class="home">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Main navigation -->
+    <header class="mast">
+      <div class="wrap top">
+        <a class="brand" href="index.html" aria-label="Amir Abdelmalak home"
+          ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 36" fill="none" aria-hidden="true">
+            <path fill="#FAFAFA" d="M0 34 19 2h7l5 12-5 8-4-10L9 34zm23 0L42 2h7l14 32h-9l-9-22-13 22z" />
+            <path d="M37.5 28H48l2.6 6H34z" fill="#ff732b" /></svg
+        ></a>
+        <nav id="nav" aria-label="Main navigation">
+          <a href="#projects">Projects</a><a href="#about">About</a><a href="#publications">Publications</a>
+        </nav>
+        <a href="#contact" class="btn contact"
+          ><svg
+            aria-hidden="true"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+            <path d="m4 6 8 6 8-6" /></svg
+          >Contact</a
+        >
+        <button class="mobile" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <i></i><i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <!-- Introduction and NASA image credit -->
+      <section class="intro">
+        <div class="gridfield"></div>
+        <div class="wrap hero">
+          <div class="lead">
+            <div class="mono overline">Aerospace engineer</div>
+            <h1>Amir<br />Abdelmalak<span>.</span></h1>
+            <p>
+              I build and test propulsion hardware at UCF, where I’ve planned and conducted 100+ rotating
+              detonation engine firings.
+            </p>
+            <div class="actions"><a href="#projects" class="btn primary">View projects</a></div>
+          </div>
+          <figure class="art">
+            <img
+              src="assets/nasa-rs25-hot-fire.jpg"
+              width="1920"
+              height="1080"
+              fetchpriority="high"
+              alt="RS-25 engine firing on the Fred Haise Test Stand at NASA’s Stennis Space Center"
+            />
+            <div class="ticks" aria-hidden="true"></div>
+            <figcaption>
+              RS-25 hot fire <span aria-hidden="true">/</span>
+              <a
+                href="https://images.nasa.gov/details/SSC-20240229-s00310"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Photo by NASA Stennis, open the NASA image record"
+                >NASA Stennis</a
+              >
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Portfolio project links -->
+      <section id="projects" class="works block">
+        <div class="wrap">
+          <div class="sectionhead">
+            <h2>Selected projects</h2>
+            <div class="filters" role="group" aria-label="Filter projects">
+              <button data-filter="All" aria-pressed="true">All</button
+              ><button data-filter="Propulsion" aria-pressed="false">Propulsion</button
+              ><button data-filter="Robotics" aria-pressed="false">Robotics</button
+              ><button data-filter="Fabrication" aria-pressed="false">Fabrication</button>
+            </div>
+          </div>
+          <div class="collection">
+            <a class="tile engine big" data-group="Propulsion" href="projects/engine/index.html">
+              <div class="thumb">
+                <img
+                  src="assets/firing.jpg"
+                  alt="Liquid-fuel test firing with a bright orange exhaust plume at the UCF test stand"
+                />
+              </div>
+              <div class="deck">
+                <div class="mono">Propulsion research</div>
+                <h3>Rotating detonation engine</h3>
+                <span class="openicon"
+                  ><svg
+                    aria-hidden="true"
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" /></svg
+                ></span>
+                <p>
+                  I integrated a hydrogen-fueled air heater and used high-speed imaging to study combustion at
+                  UCF.
+                </p>
+              </div></a
+            ><a class="tile drone big" data-group="Robotics" href="projects/drone/index.html">
+              <div class="thumb">
+                <img
+                  src="assets/quadcopter.jpg"
+                  alt="CAD model of the quadcopter with a forward-mounted Pitot tube and onboard electronics"
+                />
+              </div>
+              <div class="deck">
+                <div class="mono">Aerial robotics</div>
+                <h3>Autonomous airflow mapping</h3>
+                <span class="openicon"
+                  ><svg
+                    aria-hidden="true"
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" /></svg
+                ></span>
+                <p>
+                  I led a six-person team that built a quadcopter to map the airflow across a wind wall in
+                  real time.
+                </p>
+              </div></a
+            ><a class="tile simulation" data-group="Propulsion" href="projects/simulation/index.html">
+              <div class="thumb">
+                <img
+                  src="assets/pressure-field.png"
+                  alt="Five pressure contours from a simulated detonation wave moving along a tube"
+                  loading="lazy"
+                />
+              </div>
+              <div class="deck">
+                <div class="mono">Computational fluid dynamics</div>
+                <h3>Detonation wave simulation</h3>
+                <span class="openicon"
+                  ><svg
+                    aria-hidden="true"
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" /></svg
+                ></span>
+                <p>My ANSYS Fluent model predicted a wave speed of 1.96 km/s, within 0.5% of theory.</p>
+              </div></a
+            ><a class="tile robot" data-group="Robotics" href="projects/robot/index.html">
+              <div class="thumb">
+                <img
+                  src="assets/robot.jpg"
+                  alt="Labeled views of the tendon-driven robot showing the mechanism and drive assembly"
+                  loading="lazy"
+                />
+              </div>
+              <div class="deck">
+                <div class="mono">Mechatronics</div>
+                <h3>Force-controlled robot</h3>
+                <span class="openicon"
+                  ><svg
+                    aria-hidden="true"
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" /></svg
+                ></span>
+                <p>I calibrated a load cell and wrote a Python tool to track the motion of a robotic arm.</p>
+              </div></a
+            ><a class="tile workbench" data-group="Fabrication" href="projects/workbench/index.html">
+              <div class="thumb">
+                <img
+                  src="assets/workbench.jpg"
+                  alt="Completed wood-framed workbench with a built-in table saw and dust collection hose"
+                  loading="lazy"
+                />
+              </div>
+              <div class="deck">
+                <div class="mono">Design and fabrication</div>
+                <h3>Integrated workbench</h3>
+                <span class="openicon"
+                  ><svg
+                    aria-hidden="true"
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" /></svg
+                ></span>
+                <p>I built a mobile table saw and router bench for under $30 using mostly scrap lumber.</p>
+              </div></a
+            >
+          </div>
+          <p class="sr" aria-live="polite" id="count"></p>
+        </div>
+      </section>
+
+      <!-- Profile and education -->
+      <section id="about" class="block">
+        <div class="wrap bio">
+          <div class="portrait">
+            <img
+              src="assets/amir.jpg"
+              width="1536"
+              height="2048"
+              loading="lazy"
+              alt="Amir Abdelmalak at his Rutgers graduation"
+            />
+          </div>
+          <div class="bio-text">
+            <h2>About me</h2>
+            <p>
+              I’m Amir, an aerospace engineering master’s student at the University of Central Florida. In the
+              Propulsion and Energy Research Lab, I study how fuel and inlet air conditions affect rotating
+              detonation engines.
+            </p>
+            <p>
+              My work takes me from drawings to hardware. I machine parts, check instruments, and use
+              high-speed footage to identify how the engine burns different fuels.
+            </p>
+            <p>Away from the lab, I enjoy automotive repair, woodworking, fishing, and soccer.</p>
+            <dl class="schools">
+              <div>
+                <dt>University of Central Florida</dt>
+                <dd>M.S. in Aerospace Engineering</dd>
+                <dd>Expected May 2027</dd>
+              </div>
+              <div>
+                <dt>Rutgers University</dt>
+                <dd>B.S. in Aerospace Engineering</dd>
+                <dd>May 2025</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Publications and presentations -->
+      <section id="publications" class="block">
+        <div class="wrap papers">
+          <h2>Publications &amp; presentations</h2>
+          <article>
+            <div class="mono">AIAA SciTech Forum</div>
+            <div>
+              <h3>Preheated Air Effects on Air-Breathing Rotating Detonation Engine</h3>
+              <p>First author · Presentation scheduled for January 2027</p>
+            </div>
+            <a href="projects/engine/index.html" class="textlink">View research</a>
+          </article>
+          <article>
+            <div class="mono">IEEE ICRA 2024</div>
+            <div>
+              <h3>Hybrid Force-Position Control of an Elastic Tendon-Driven Scrubbing Robot (TEDSR)</h3>
+              <p>International Conference on Robotics and Automation</p>
+            </div>
+            <a
+              href="https://doi.org/10.1109/ICRA57147.2024.10610594"
+              target="_blank"
+              rel="noopener"
+              class="textlink"
+              >Read paper</a
+            >
+          </article>
+        </div>
+      </section>
+    </main>
+    <!-- Contact information -->
+    <footer id="contact">
+      <div class="wrap">
+        <div class="connect">
+          <div>
+            <h2>Get in touch<span>.</span></h2>
+          </div>
+          <div class="contactpanel">
+            <div class="mailrow">
+              <a class="address" href="mailto:amir.abdelmalak.eng@gmail.com">amir.abdelmalak.eng@gmail.com</a>
+              <button id="copy" aria-label="Copy email address" title="Copy email address">
+                <svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="8" y="8" width="12" height="13" rx="2" />
+                  <path d="M15 5V3H3v12h2" />
+                </svg>
+              </button>
+              <div role="status" class="copyinfo"></div>
+            </div>
+            <div class="bottomlinks">
+              <a href="https://www.linkedin.com/in/amir-abdelmalak/" target="_blank" rel="noopener"
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M4 2a2 2 0 1 0 0 4 2 2 0 1 0 0-4ZM2 8h4v14H2zm7 0h4v2c.9-1.4 2.2-2.3 4.4-2.3 3.7 0 4.6 2.4 4.6 6.1V22h-4v-7c0-2.2-.4-3.4-2.3-3.4-1.8 0-2.7 1.3-2.7 3.4v7H9z"
+                  />
+                </svg>
+                LinkedIn</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="signature"><small>© 2026 Amir Abdelmalak</small><a href="#top">Back to top</a></div>
+      </div>
+    </footer>
+
+    <!-- Image viewer -->
+    <dialog id="lightbox" aria-label="Expanded project image">
+      <div class="viewer">
+        <button class="dismiss" aria-label="Close image" autofocus>
+          <svg
+            aria-hidden="true"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m6 6 12 12M6 18 18 6" />
+          </svg></button
+        ><img alt="" />
+        <p></p>
+      </div>
+    </dialog>
+  </body>
+</html>

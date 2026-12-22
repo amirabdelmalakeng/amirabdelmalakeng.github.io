@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rotating detonation engine | Amir Abdelmalak</title>
+    <meta
+      name="description"
+      content="I integrated a hydrogen-fueled air heater and used high-speed imaging to study combustion at UCF."
+    />
+    <meta name="theme-color" content="#0b0d0e" />
+    <link rel="icon" href="../../mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="../../fonts/display.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../site.js" defer></script>
+  </head>
+  <body id="top" class="detail">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Main navigation -->
+    <header class="mast">
+      <div class="wrap top">
+        <a class="brand" href="../../index.html" aria-label="Amir Abdelmalak home"
+          ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 36" fill="none" aria-hidden="true">
+            <path fill="#FAFAFA" d="M0 34 19 2h7l5 12-5 8-4-10L9 34zm23 0L42 2h7l14 32h-9l-9-22-13 22z" />
+            <path d="M37.5 28H48l2.6 6H34z" fill="#ff732b" /></svg
+        ></a>
+        <nav id="nav" aria-label="Main navigation">
+          <a href="../../index.html#projects">Projects</a><a href="../../index.html#about">About</a
+          ><a href="../../index.html#publications">Publications</a>
+        </nav>
+        <a href="#contact" class="btn contact"
+          ><svg
+            aria-hidden="true"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+            <path d="m4 6 8 6 8-6" /></svg
+          >Contact</a
+        >
+        <button class="mobile" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <i></i><i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <div class="case wrap">
+        <!-- Project overview -->
+        <div class="case-head">
+          <a class="crumb" href="../../index.html#projects"
+            ><svg
+              aria-hidden="true"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="3" width="7" height="7" rx="1" />
+              <rect x="3" y="14" width="7" height="7" rx="1" />
+              <rect x="14" y="14" width="7" height="7" rx="1" />
+            </svg>
+            All projects</a
+          >
+          <div class="mono overline">Propulsion research</div>
+          <h1>Rotating detonation engine<span>.</span></h1>
+          <p>
+            An engine built for hydrogen became the starting point for my graduate research. I wanted to
+            understand how hydrocarbon fuels and inlet air conditions affect detonation.
+          </p>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt>Role</dt>
+            <dd>Graduate researcher</dd>
+          </div>
+          <div>
+            <dt>Setting</dt>
+            <dd>University of Central Florida</dd>
+          </div>
+          <div>
+            <dt>Tools &amp; methods</dt>
+            <dd>CAD, Cantera, LabVIEW, high-speed imaging, machining</dd>
+          </div>
+        </dl>
+
+        <section class="story">
+          <div>
+            <h2>Running a test campaign</h2>
+            <p>
+              I planned and conducted more than 100 firings at UCF’s Propulsion and Energy Research Lab. I
+              developed test matrices for runs with preheated air and coordinated the experiments with other
+              researchers. The variables included fuel–air ratio, mass flow rate, and ignition conditions.
+            </p>
+            <p>
+              Before each run, I checked valve and sensor operation against written procedures. During
+              testing, I traced an unexpected pressure reading to heat-damaged piping and repeated the test to
+              verify the repair.
+            </p>
+          </div>
+          <figure class="first">
+            <button class="photo" aria-label="Enlarge image" aria-haspopup="dialog">
+              <img
+                src="../../assets/firing.jpg"
+                alt="A plume extending from the engine during a liquid-fuel test"
+              /><span
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9V3h6M3 15v6h6m6 0h6v-6M15 3h6v6" /></svg
+              ></span>
+            </button>
+            <figcaption>Liquid-fuel engine test at UCF.</figcaption>
+          </figure>
+        </section>
+        <section class="story">
+          <div>
+            <h2>Integrating the air heater</h2>
+            <p>
+              To study how inlet temperature affects combustion, I integrated a hydrogen-fueled air heater, or
+              vitiator, into the engine test stand. I drew the piping and instrumentation diagram (P&amp;ID)
+              and reviewed the layout with the research team before modifying the stand.
+            </p>
+            <p>
+              I machined piping components, rebuilt the plumbing, and checked the connections for leaks. I
+              then ran engine tests with air heated by the vitiator.
+            </p>
+          </div>
+          <figure class="drawing">
+            <button
+              class="photo"
+              aria-label="Enlarge vitiator piping and instrumentation diagram"
+              aria-haspopup="dialog"
+            >
+              <img
+                src="../../assets/vitiator-pid.webp"
+                alt="Schematic tracing the main air, secondary air, and hydrogen lines through regulators and pneumatic valves to the vitiator upstream of the rotating detonation engine."
+                width="750"
+                height="395"
+                loading="lazy"
+              /><span
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9V3h6M3 15v6h6m6 0h6v-6M15 3h6v6" /></svg
+              ></span>
+            </button>
+            <figcaption>
+              I used this P&amp;ID for the original vitiator and will use it again for the replacement.
+            </figcaption>
+          </figure>
+        </section>
+        <section class="story">
+          <div>
+            <h2>Designing a replacement vitiator</h2>
+            <p>
+              I designed a replacement vitiator in CAD to address the original heater’s wall cooling
+              limitations. I selected pressure regulators, tubing, and fittings for the operating conditions
+              and prepared a bill of materials.
+            </p>
+            <p>The lab’s principal investigator and postdoctoral researchers approved the design.</p>
+          </div>
+          <figure class="drawing">
+            <button
+              class="photo"
+              aria-label="Enlarge replacement vitiator CAD assembly"
+              aria-haspopup="dialog"
+            >
+              <img
+                src="../../assets/vitiator-cad.webp"
+                alt="CAD side view of the replacement vitiator with pressure transducers at both ends, a central ignition port, a perforated plate, and a downstream thermocouple."
+                width="856"
+                height="445"
+                loading="lazy"
+              /><span
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9V3h6M3 15v6h6m6 0h6v-6M15 3h6v6" /></svg
+              ></span>
+            </button>
+            <figcaption>
+              Replacement vitiator CAD assembly showing the mixing section and instrumentation layout.
+            </figcaption>
+          </figure>
+        </section>
+        <section class="story">
+          <div>
+            <h2>Modeling inlet conditions</h2>
+            <p>
+              I built a Cantera model to estimate reactant flow rates while keeping the oxygen concentration
+              close to that of air. The planned tests target inlet temperatures of 517–805 K.
+            </p>
+            <p>
+              In engine testing, I achieved ethylene–air detonation in a narrow-gap engine originally designed
+              for hydrogen. I used high-speed imaging to distinguish combustion modes.
+            </p>
+          </div>
+          <figure class="">
+            <button class="photo" aria-label="Enlarge image" aria-haspopup="dialog">
+              <img
+                src="../../assets/cantera.jpg"
+                alt="Model curves showing the relationship between equivalence ratio and mixture temperature"
+                loading="lazy"
+              /><span
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9V3h6M3 15v6h6m6 0h6v-6M15 3h6v6" /></svg
+              ></span>
+            </button>
+            <figcaption>
+              Cantera predictions of mixture temperature for different operating conditions.
+            </figcaption>
+          </figure>
+        </section>
+        <div class="more">
+          <a class="textlink" href="../../index.html#projects">All projects</a
+          ><a class="follow" href="../drone/index.html"
+            ><span class="mono">Next project</span>Autonomous airflow mapping</a
+          >
+        </div>
+      </div>
+    </main>
+    <!-- Contact information -->
+    <footer id="contact">
+      <div class="wrap">
+        <div class="connect">
+          <div>
+            <h2>Get in touch<span>.</span></h2>
+          </div>
+          <div class="contactpanel">
+            <div class="mailrow">
+              <a class="address" href="mailto:amir.abdelmalak.eng@gmail.com">amir.abdelmalak.eng@gmail.com</a>
+              <button id="copy" aria-label="Copy email address" title="Copy email address">
+                <svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="8" y="8" width="12" height="13" rx="2" />
+                  <path d="M15 5V3H3v12h2" />
+                </svg>
+              </button>
+              <div role="status" class="copyinfo"></div>
+            </div>
+            <div class="bottomlinks">
+              <a href="https://www.linkedin.com/in/amir-abdelmalak/" target="_blank" rel="noopener"
+                ><svg
+                  aria-hidden="true"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M4 2a2 2 0 1 0 0 4 2 2 0 1 0 0-4ZM2 8h4v14H2zm7 0h4v2c.9-1.4 2.2-2.3 4.4-2.3 3.7 0 4.6 2.4 4.6 6.1V22h-4v-7c0-2.2-.4-3.4-2.3-3.4-1.8 0-2.7 1.3-2.7 3.4v7H9z"
+                  />
+                </svg>
+                LinkedIn</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="signature"><small>© 2026 Amir Abdelmalak</small><a href="#top">Back to top</a></div>
+      </div>
+    </footer>
+
+    <!-- Image viewer -->
+    <dialog id="lightbox" aria-label="Expanded project image">
+      <div class="viewer">
+        <button class="dismiss" aria-label="Close image" autofocus>
+          <svg
+            aria-hidden="true"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m6 6 12 12M6 18 18 6" />
+          </svg></button
+        ><img alt="" />
+        <p></p>
+      </div>
+    </dialog>
+  </body>
+</html>
